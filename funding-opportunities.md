@@ -30,7 +30,7 @@ The Coefficient Giving capacity-building route above is also relevant to a large
 A larger joint proposal could bring together:
 
 - **Technology development:** Gunnar and the existing technical team, with additional engineering and applied AI expertise where needed.
-- **Adoption and community:** Collective Intelligence Works (in development), supporting onboarding, use-case development, researcher engagement and implementation.
+- **Adoption and community:** support for onboarding, use-case development, researcher engagement and implementation.
 - **Research and evaluation:** a methodological collaborator or university team, potentially including Alex Csaky or other suitable researchers.
 - **Collaborative working practices:** potential input from Dark Matter Labs or Nesta.
 - **Security and information governance:** specialist researchers, including expertise in agent permissions and trusted exchange.

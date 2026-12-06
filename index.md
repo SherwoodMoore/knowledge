@@ -1,6 +1,6 @@
 # Sherwood Moore — Research and Collaboration
 
-Selected research, updates, and proposals from Sherwood Moore, developing **Collective Intelligence Works**.
+Selected research, updates, and proposals from Sherwood Moore.
 
 ## Usage
 
@@ -13,7 +13,7 @@ This public feed is for researchers, developers, and potential collaborators int
 
 ## Work in progress
 
-I am investigating the information-sharing needs of alignment researchers, exploring evaluation approaches, and using Bubble Connector to inform improvements to onboarding and usability. Through Collective Intelligence Works, I am developing work on the adoption and implementation of AI-supported coordination.
+I am investigating the information-sharing needs of alignment researchers, exploring evaluation approaches, and using Bubble Connector to inform improvements to onboarding and usability. I am developing work on the adoption and implementation of AI-supported coordination.
 
 The plans, budgets, and collaboration opportunities presented here are proposals, not agreed commitments.
 

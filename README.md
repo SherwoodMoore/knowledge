@@ -1,6 +1,6 @@
 # Sherwood Moore — Research and Collaboration
 
-A public knowledge feed from Sherwood Moore, developing **Collective Intelligence Works**.
+A public knowledge feed from Sherwood Moore.
 
 **[Start with the feed overview](index.md)** for the research updates, adoption plan, funding opportunities, resources, and potential collaborations.
 
