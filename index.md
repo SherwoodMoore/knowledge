@@ -11,13 +11,21 @@ This public feed is for researchers, developers, and potential collaborators int
 - [Research resources](research-resources.md): relevant initiatives, evidence, and methods.
 - [Potential collaborations](potential-collaborations.md): exploratory opportunities for complementary expertise.
 
-## Latest research update — 7 December 2026
+## Latest collaboration update — 7 December 2026
+
+**For Gunnar's attention:** [Antonia & Sherwood — Article Development Discussion](article-development-discussion.md).
+
+Two proposed LessWrong articles: an introduction to Bubble Connector and a broader exploration of cross-project knowledge sharing to accelerate epistemic technology development. Working thesis, article checklist, and questions for discussion on Thursday, 10 December.
+
+[Article development summary](2026-12-07_sherwood_articles_SUMMARY.md) · [Publication log](2026-12-07_sherwood_articles_LOG.md).
+
+## Research update — 7 December 2026
 
 **For Gunnar's attention:** [Repurposing AI Safety Evaluation for Agent Effectiveness](agentic-evaluation-research.md).
 
 Could existing automated AI safety evaluation technologies help measure how accurately and consistently Bubble Connector agents understand research needs, identify meaningful connections and share relevant information? The assessment recommends exploring Inspect AI, Petri and Bloom, and scientific retrieval and personalization benchmarks.
 
-[Read the latest summary and questions for Gunnar and Antonia](2026-12-07_sherwood_SUMMARY.md) · [Publication log](2026-12-07_sherwood_LOG.md).
+[Read the evaluation summary and questions for Gunnar and Antonia](2026-12-07_sherwood_SUMMARY.md) · [Publication log](2026-12-07_sherwood_LOG.md).
 
 ## Work in progress
 
