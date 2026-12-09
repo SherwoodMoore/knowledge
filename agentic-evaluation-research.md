@@ -330,6 +330,67 @@ The proposed number of cases is a starting point for development, not a statisti
 
 The fourth phase is essential. [ChatBench](https://aclanthology.org/2025.acl-long.1262/) found that AI performance in isolation did not reliably predict the performance of humans working with that AI. Better agent benchmark scores therefore cannot substitute for evidence of actual researcher benefit.
 
+## 11. Should we evaluate Bubble Connector before introducing it to researchers?
+
+**Absolutely. But I would distinguish between establishing technical readiness and establishing actual researcher value.**
+
+The former should happen before a pilot. The latter can only be established through engagement with researchers.
+
+I would develop three levels of evaluation.
+
+| Evaluation level | Central question | When |
+|---|---|---|
+| **Agent capability evaluation** | Can the individual agents reliably perform their intended functions? | Before pilot |
+| **End-to-end evaluation** | Can the network consistently identify and facilitate valuable knowledge exchanges while respecting permissions? | Before pilot |
+| **Researcher value evaluation** | Does using Bubble Connector actually help researchers advance their work at an acceptable cost in time and effort? | During pilot |
+
+### How I would conduct the pre-pilot evaluation
+
+The primary research interviews could provide the raw material for developing realistic evaluation cases.
+
+For example, a researcher describes a historical breakthrough that occurred after discovering a relevant argument from another researcher.
+
+We could reconstruct the situation, using approved material, and test whether Bubble Connector could have identified that connection **without being told the eventual outcome**.
+
+1. **Document a real research experience**
+
+   Capture the original inquiry, context and information available at the time.
+
+2. **Reconstruct the research environment**
+
+   Create researcher profiles and representative knowledge feeds.
+
+3. **Establish evaluation criteria**
+
+   Identify known valuable connections, misleading connections and information-sharing restrictions.
+
+4. **Test different agent configurations**
+
+   Compare context, instructions, retrieval methods and models across repeated runs.
+
+5. **Evaluate and improve**
+
+   Assess findings through automated checks and expert review.
+
+6. **Determine pilot readiness**
+
+   Establish whether performance, consistency and safeguards are sufficient for limited human-supervised use.
+
+## 12. What should we compare?
+
+I would initially compare four approaches using the same approved information.
+
+| Approach | What it helps establish |
+|---|---|
+| Conventional search and retrieval | How much can be accomplished without agentic interpretation? |
+| Standard LLM with access to shared information | Does AI reasoning alone improve discovery? |
+| Bubble Connector with personalized researcher context | Does understanding the researcher's inquiries create additional value? |
+| Human-curated knowledge exchange | How does the agent's performance compare with informed human judgment? |
+
+I would also compare explicit inquiry-based discovery with proactive discovery, and repeat the tests to understand performance variability.
+
+We should reserve some evaluation cases for testing after development, so that we don't mistake improvements on familiar examples for genuine improvements in agent capabilities.
+
 ## Questions to explore with Gunnar and Antonia
 
 Two questions would materially help determine the best technical approach:
